@@ -8,7 +8,7 @@ Landing page interactiva que presenta el concepto de Auria Wallet y permite expl
 
 - **Sitio desplegado:** _Pendiente del despliegue en Vercel._
 - **URL para completar después del despliegue:** reemplaza el marcador cuando Vercel asigne el dominio:
-  `https://TU-PROYECTO.vercel.app`
+  `https://lading-pages-auria-wallet.vercel.app/`
 - **Acceso oficial de Auria Wallet:** [Iniciar sesión](https://auriawallet-frontend.vercel.app/login)
 
 ## Funcionalidades de la demo

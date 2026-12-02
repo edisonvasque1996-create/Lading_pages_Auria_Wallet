@@ -40,11 +40,11 @@ export function App() {
       setPhoneScreen('trade');
     }
 
-    const simEl = document.getElementById('simulador');
-    if (simEl) {
-      simEl.scrollIntoView({ behavior: 'smooth' });
+    const conversionSection = document.getElementById('simulador');
+    if (conversionSection) {
+      conversionSection.scrollIntoView({ behavior: 'smooth' });
     }
-    showToast(`Cotización ${currency} preseleccionada en el simulador`, 'success');
+    showToast(`Cotización ${currency} lista para consultar`, 'success');
   };
 
   return (

@@ -32,8 +32,8 @@ function getUpdateTime() {
 
 export function useExchangeRates() {
   const [rates, setRates] = useState<ExchangeRates>(INITIAL_RATES);
-  const [providerStatus, setProviderStatus] = useState('Datos de demostración');
-  const [lastUpdated, setLastUpdated] = useState('Sin consulta');
+  const [providerStatus, setProviderStatus] = useState('Actualizando');
+  const [lastUpdated, setLastUpdated] = useState('En curso');
 
   const fetchLiveMarketRates = useCallback(async (signal: AbortSignal) => {
     try {
@@ -57,7 +57,7 @@ export function useExchangeRates() {
         ARS_USD: 1 / usdArs,
         ARS_EUR: 1 / eurArs,
       });
-      setProviderStatus('ExchangeRate-API · referencia');
+      setProviderStatus('Actualizado');
       setLastUpdated(getUpdateTime());
       return;
     } catch (error) {
@@ -87,12 +87,12 @@ export function useExchangeRates() {
           ARS_EUR: 1 / eurArs,
         };
       });
-      setProviderStatus('Frankfurter · ARS referencial');
+      setProviderStatus('Actualización parcial');
       setLastUpdated(getUpdateTime());
     } catch (error) {
       if (signal.aborted) return;
-      console.warn('No fue posible consultar Frankfurter; se mantienen datos de demostración.', error);
-      setProviderStatus('Sin conexión · cotizaciones sin actualizar');
+      console.warn('No fue posible actualizar las cotizaciones.', error);
+      setProviderStatus('Sin actualización');
     }
   }, []);
 

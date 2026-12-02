@@ -179,7 +179,7 @@ export function PhonePrototype({
     }
 
     onScreenChange('receipt');
-    onShowToast('Simulación completada en la interfaz; no se realizó ninguna transacción.', 'info');
+    onShowToast('Detalle de tu operación listo para revisar.', 'success');
   };
 
   const handleExecuteConvert = () => {
@@ -205,7 +205,7 @@ export function PhonePrototype({
     });
 
     onScreenChange('receipt');
-    onShowToast('Conversión simulada en la interfaz; no se movió dinero.', 'info');
+    onShowToast('Tu conversión está lista para revisar.', 'success');
   };
 
   const openStoredReceipt = (item: ActivityRecord) => {
@@ -214,11 +214,11 @@ export function PhonePrototype({
   };
 
   const screenPills: { id: PhoneScreen; label: string }[] = [
-    { id: 'home', label: '1. Inicio' },
-    { id: 'trade', label: '2. Comprar/Vender' },
-    { id: 'convert', label: '3. Convertir' },
-    { id: 'activity', label: '4. Actividad' },
-    { id: 'receipt', label: '5. Comprobante' },
+    { id: 'home', label: 'Inicio' },
+    { id: 'trade', label: 'Comprar/Vender' },
+    { id: 'convert', label: 'Convertir' },
+    { id: 'activity', label: 'Actividad' },
+    { id: 'receipt', label: 'Detalle' },
   ];
 
   const filteredActivities = ACTIVITY_RECORDS.filter(
@@ -235,16 +235,15 @@ export function PhonePrototype({
           {/* COLUMNA IZQUIERDA: DESCRIPCIÓN DE LAS PANTALLAS */}
           <div className="lg:col-span-6 text-center lg:text-left">
             <span className="inline-block px-3.5 py-1 rounded-full bg-limeAuria/15 border border-limeAuria/30 text-limeAuria font-bold text-xs uppercase tracking-wider mb-4">
-              Prototipo Interactivo
+              Una billetera para tu día a día
             </span>
             <h2 className="font-display font-extrabold text-3xl sm:text-4xl lg:text-5xl tracking-tight text-white mb-5">
-              Explorá la demostración de{' '}
+              Hacé más simple tu vida financiera con{' '}
               <span className="text-limeAuria">Auria Wallet</span>
             </h2>
             <p className="text-base text-emerald-100/80 leading-relaxed mb-8 max-w-xl mx-auto lg:mx-0">
-              Navegá por cinco pantallas de ejemplo. Los saldos, operaciones e historial son ficticios
-              y solo cambian temporalmente en esta página. No se crean cuentas, no se mueve dinero y
-              los comprobantes no son documentos oficiales.
+              Gestioná ARS, USD y EUR desde una experiencia clara e intuitiva. Consultá tus saldos,
+              compará cotizaciones y mantené tu actividad organizada en un solo lugar.
             </p>
 
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5 text-left max-w-xl mx-auto lg:mx-0">
@@ -253,10 +252,10 @@ export function PhonePrototype({
                 className="p-4 rounded-2xl bg-emeraldDeep/80 hover:bg-emeraldDeep border border-white/10 hover:border-limeAuria/40 transition"
               >
                 <p className="font-display font-bold text-sm text-limeAuria">
-                  01. Dashboard Consolidado
+                  01. Tus monedas, en un solo lugar
                 </p>
                 <p className="text-xs text-emerald-200/75 mt-1">
-                  Saldo total de $1.420.000 ARS con botón de privacidad y billeteras individuales.
+                  Una vista clara de tus saldos en ARS, USD y EUR, con privacidad a tu alcance.
                 </p>
               </button>
 
@@ -265,10 +264,10 @@ export function PhonePrototype({
                 className="p-4 rounded-2xl bg-emeraldDeep/80 hover:bg-emeraldDeep border border-white/10 hover:border-limeAuria/40 transition"
               >
                 <p className="font-display font-bold text-sm text-limeAuria">
-                  02. Compra y Venta Directa
+                  02. Compra y venta simple
                 </p>
                 <p className="text-xs text-emerald-200/75 mt-1">
-                  Cálculo de demostración con cotizaciones referenciales.
+                  Consultá la tasa del mercado y tené claridad antes de cada cambio.
                 </p>
               </button>
 
@@ -277,10 +276,10 @@ export function PhonePrototype({
                 className="p-4 rounded-2xl bg-emeraldDeep/80 hover:bg-emeraldDeep border border-white/10 hover:border-limeAuria/40 transition"
               >
                 <p className="font-display font-bold text-sm text-limeAuria">
-                  03. Conversión Cruzada
+                  03. Conversión al instante
                 </p>
                 <p className="text-xs text-emerald-200/75 mt-1">
-                  Explorá un ejemplo de conversión de USD a EUR.
+                  Calculá cuánto recibís al convertir entre monedas.
                 </p>
               </button>
 
@@ -289,10 +288,10 @@ export function PhonePrototype({
                 className="p-4 rounded-2xl bg-emeraldDeep/80 hover:bg-emeraldDeep border border-white/10 hover:border-limeAuria/40 transition"
               >
                 <p className="font-display font-bold text-sm text-limeAuria">
-                  04 & 05. Actividad y Tickets
+                  04 & 05. Actividad y comprobantes
                 </p>
                 <p className="text-xs text-emerald-200/75 mt-1">
-                  Historial y comprobantes de muestra, sin descarga ni envío.
+                  Encontrá los detalles de tus movimientos cuando los necesites.
                 </p>
               </button>
             </div>
@@ -466,7 +465,7 @@ export function PhonePrototype({
                           }}
                           role="button"
                           tabIndex={0}
-                          aria-label="Ver saldo ARS de demostración"
+                          aria-label="Consultar saldo ARS"
                           className="bg-white hover:bg-creamCard/70 cursor-pointer rounded-2xl p-2.5 px-3 flex items-center justify-between shadow-sm border border-black/5 transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emeraldDeep"
                         >
                           <div className="flex items-center gap-2.5">
@@ -494,7 +493,7 @@ export function PhonePrototype({
                           }}
                           role="button"
                           tabIndex={0}
-                          aria-label="Ver saldo USD de demostración"
+                          aria-label="Consultar saldo USD"
                           className="bg-white hover:bg-creamCard/70 cursor-pointer rounded-2xl p-2.5 px-3 flex items-center justify-between shadow-sm border border-black/5 transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emeraldDeep"
                         >
                           <div className="flex items-center gap-2.5">
@@ -524,7 +523,7 @@ export function PhonePrototype({
                           }}
                           role="button"
                           tabIndex={0}
-                          aria-label="Ver saldo EUR de demostración"
+                          aria-label="Consultar saldo EUR"
                           className="bg-white hover:bg-creamCard/70 cursor-pointer rounded-2xl p-2.5 px-3 flex items-center justify-between shadow-sm border border-black/5 transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emeraldDeep"
                         >
                           <div className="flex items-center gap-2.5">
@@ -608,7 +607,7 @@ export function PhonePrototype({
 
                       <div className="mb-4">
                         <label className="block text-[11px] font-semibold text-gray-600 mb-1">
-                          {tradeDirection === 'comprar' ? 'Pagás aproximadamente' : 'Recibís aproximadamente'}
+                          {tradeDirection === 'comprar' ? 'Pagás' : 'Recibís'}
                         </label>
                         <div className="bg-emeraldDeep/5 rounded-2xl p-3 flex items-center justify-between border border-emeraldDeep/10">
                           <div className="flex items-center gap-2">
@@ -625,7 +624,7 @@ export function PhonePrototype({
                         onClick={handleExecuteTrade}
                         className="mt-auto w-full bg-limeAuria hover:bg-limeAuria/90 text-emeraldDeep font-display font-bold py-3.5 rounded-2xl transition active:scale-[0.98]"
                       >
-                        Simular {tradeDirection}
+                        Revisar operación
                       </button>
                     </div>
                   )}
@@ -674,7 +673,7 @@ export function PhonePrototype({
 
                       <div className="mb-4">
                         <label className="block text-[11px] font-semibold text-gray-600 mb-1">
-                          Recibís aproximadamente
+                          Recibís
                         </label>
                         <div className="bg-emeraldDeep/5 rounded-2xl p-3 flex items-center justify-between border border-emeraldDeep/10">
                           <div className="flex items-center gap-2">
@@ -688,14 +687,14 @@ export function PhonePrototype({
                       </div>
 
                       <p className="text-[10px] text-gray-500 text-center mb-4">
-                        Tipo de cambio de referencia: 1 USD = {rates.USD_EUR.toFixed(4)} EUR
+                        Tasa actual: 1 USD = {rates.USD_EUR.toFixed(4)} EUR
                       </p>
 
                       <button
                         onClick={handleExecuteConvert}
                         className="mt-auto w-full bg-limeAuria hover:bg-limeAuria/90 text-emeraldDeep font-display font-bold py-3.5 rounded-2xl transition active:scale-[0.98]"
                       >
-                        Simular conversión
+                        Revisar conversión
                       </button>
                     </div>
                   )}
@@ -792,21 +791,21 @@ export function PhonePrototype({
                         <div className="w-10 h-10 mx-auto mb-2 rounded-full bg-limeAuria flex items-center justify-center text-emeraldDeep font-bold">
                           ✓
                         </div>
-                        <p className="text-center text-xs text-gray-500 mb-1">Comprobante de demostración</p>
+                        <p className="text-center text-xs text-gray-500 mb-1">Detalle de operación</p>
                         <h5 className="text-center font-display font-bold text-base mb-4">
                           {receipt.operation}
                         </h5>
                         <div className="space-y-2 text-xs">
                           <div className="flex justify-between border-b border-black/5 pb-2">
-                            <span className="text-gray-500">Pagaste</span>
+                            <span className="text-gray-500">Enviás</span>
                             <span className="font-bold">{receipt.paid}</span>
                           </div>
                           <div className="flex justify-between border-b border-black/5 pb-2">
-                            <span className="text-gray-500">Recibiste</span>
+                            <span className="text-gray-500">Recibís</span>
                             <span className="font-bold">{receipt.received}</span>
                           </div>
                           <div className="flex justify-between border-b border-black/5 pb-2">
-                            <span className="text-gray-500">Cotización</span>
+                            <span className="text-gray-500">Tasa</span>
                             <span className="font-bold">{receipt.rate}</span>
                           </div>
                           <div className="flex justify-between">
@@ -817,7 +816,7 @@ export function PhonePrototype({
                       </div>
 
                       <p className="mt-4 text-center text-[10px] text-gray-500">
-                        Este comprobante es ficticio y no tiene validez financiera.
+                        Revisá los detalles antes de continuar con tu operación.
                       </p>
                       <button
                         onClick={() => onScreenChange('home')}

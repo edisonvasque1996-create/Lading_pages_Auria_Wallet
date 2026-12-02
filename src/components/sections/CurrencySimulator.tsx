@@ -57,28 +57,27 @@ export function CurrencySimulator({
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center max-w-2xl mx-auto mb-12">
           <span className="inline-block px-3.5 py-1 rounded-full bg-emeraldDeep/10 text-emeraldDeep font-bold text-xs uppercase tracking-wider mb-3">
-            Simulador de cotizaciones referenciales
+            Conversión de monedas
           </span>
           <h2 className="font-display font-extrabold text-3xl sm:text-4xl lg:text-5xl tracking-tight mb-4">
-            Estimá conversiones entre monedas
+            Tu próximo cambio, en segundos
           </h2>
           <p className="text-base text-emeraldDeep/75">
-            Calculá conversiones estimadas entre ARS, USD y EUR. Los valores son orientativos y no
-            ejecutan operaciones financieras.
+            Convertí entre ARS, USD y EUR con cotizaciones actualizadas y conocé la tasa antes de decidir.
           </p>
         </div>
 
         <div className="bg-white rounded-3xl p-6 sm:p-10 shadow-xl border border-emeraldDeep/10 max-w-4xl mx-auto">
-          {/* Estado del motor FX */}
+          {/* Actualización del mercado */}
           <div className="flex flex-wrap items-center justify-between gap-3 pb-6 mb-6 border-b border-gray-100">
             <div className="flex items-center gap-2 text-xs font-semibold text-emeraldDeep">
               <span className="w-2.5 h-2.5 rounded-full bg-limeAuria" />
               <span>
-                Estado de cotizaciones: <strong>{providerStatus}</strong>
+                Mercado: <strong>{providerStatus}</strong>
               </span>
             </div>
             <span className="px-3 py-1 rounded-full bg-creamSurface text-emeraldDeep/80 text-xs font-medium border border-emeraldDeep/10">
-              Consultado: {lastUpdated}
+              Actualizado: {lastUpdated}
             </span>
           </div>
 
@@ -86,7 +85,7 @@ export function CurrencySimulator({
             {/* Moneda origen */}
             <div className="md:col-span-5 bg-creamSurface rounded-2xl p-4 border border-emeraldDeep/10 focus-within:border-emeraldDeep transition">
               <label htmlFor="reference-amount" className="block text-xs font-semibold text-emeraldDeep/60 mb-2">
-                Monto de referencia
+                Monto a convertir
               </label>
               <div className="flex items-center justify-between gap-2">
                 <input
@@ -124,7 +123,7 @@ export function CurrencySimulator({
             {/* Moneda destino */}
             <div className="md:col-span-5 bg-emeraldDeep rounded-2xl p-4 text-white">
               <label className="block text-xs font-semibold text-emerald-200/75 mb-2">
-                Resultado estimado
+                Recibís
               </label>
               <div className="flex items-center justify-between gap-2">
                 <span className="font-display font-extrabold text-2xl sm:text-3xl text-limeAuria truncate">
@@ -154,14 +153,14 @@ export function CurrencySimulator({
                 </span>
               </div>
               <span className="text-xs text-gray-500">
-                Estimación únicamente informativa; pueden aplicar comisiones y spreads externos.
+                La tasa puede variar según el mercado y el momento de la operación.
               </span>
             </div>
             <a
               href={AURIA_LOGIN_URL}
               className="w-full sm:w-auto px-6 py-3.5 rounded-xl bg-emeraldDeep hover:bg-emeraldCard text-white font-bold text-sm transition"
             >
-              Ir al acceso oficial →
+              Continuar con Auria →
             </a>
           </div>
         </div>

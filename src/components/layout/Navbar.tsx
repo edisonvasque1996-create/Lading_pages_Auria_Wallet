@@ -19,19 +19,19 @@ export function Navbar() {
 
         <nav className="hidden md:flex items-center gap-7 text-sm font-medium text-emerald-100/80">
           <a href="#presentacion" className="hover:text-limeAuria transition">
-            Qué es Auria
+            Inicio
           </a>
           <a href="#app-interactiva" className="hover:text-limeAuria transition">
-            Prototipo App
+            Tu billetera
           </a>
           <a href="#simulador" className="hover:text-limeAuria transition">
-            Simulador
+            Cotizaciones
           </a>
           <a href="#beneficios" className="hover:text-limeAuria transition">
             Beneficios
           </a>
-          <a href="#arquitectura" className="hover:text-limeAuria transition">
-            Arquitectura & Seguridad
+          <a href="#seguridad" className="hover:text-limeAuria transition">
+            Seguridad
           </a>
         </nav>
 
@@ -66,21 +66,21 @@ export function Navbar() {
             onClick={() => setMobileOpen(false)}
             className="block py-2 text-limeAuria font-semibold"
           >
-            Qué es Auria & Mercado FX
+            Inicio y cotizaciones
           </a>
           <a
             href="#app-interactiva"
             onClick={() => setMobileOpen(false)}
             className="block py-2 text-emerald-100 hover:text-limeAuria"
           >
-            Prototipo Interactivo
+            Tu billetera
           </a>
           <a
             href="#simulador"
             onClick={() => setMobileOpen(false)}
             className="block py-2 text-emerald-100 hover:text-limeAuria"
           >
-            Simulador de Referencia
+            Convertir monedas
           </a>
           <a
             href="#beneficios"
@@ -90,11 +90,11 @@ export function Navbar() {
             Beneficios
           </a>
           <a
-            href="#arquitectura"
+            href="#seguridad"
             onClick={() => setMobileOpen(false)}
             className="block py-2 text-emerald-100 hover:text-limeAuria"
           >
-            Arquitectura & Seguridad
+            Seguridad
           </a>
         </div>
       )}

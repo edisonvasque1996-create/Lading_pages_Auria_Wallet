@@ -13,13 +13,13 @@ export function BentoFeatures({ rates }: BentoFeaturesProps) {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="max-w-2xl mb-14">
           <span className="inline-block px-3.5 py-1 rounded-full bg-limeAuria text-emeraldDeep font-bold text-xs uppercase tracking-wider mb-3">
-            Recorrido de demostración
+            Más libertad para tus finanzas
           </span>
           <h2 className="font-display font-extrabold text-3xl sm:text-4xl lg:text-5xl tracking-tight mb-4">
-            Una vista previa de la experiencia
+            Todo lo que necesitás, en una sola billetera
           </h2>
           <p className="text-base text-emeraldDeep/70">
-            Explora las pantallas y los cálculos de referencia de este prototipo frontend.
+            Simplificá tu día a día con herramientas para administrar y mover tu dinero entre monedas.
           </p>
         </div>
 
@@ -31,11 +31,10 @@ export function BentoFeatures({ rates }: BentoFeaturesProps) {
                 ◈
               </div>
               <h3 className="font-display font-bold text-2xl mb-3">
-                Saldos de ejemplo en tres monedas
+                Tus monedas, en equilibrio
               </h3>
               <p className="text-sm sm:text-base text-emeraldDeep/75 leading-relaxed mb-6">
-                Los saldos que aparecen aquí son datos ilustrativos guardados solo en el estado de
-                la página. No representan cuentas ni fondos reales.
+                Organizá ARS, USD y EUR en un solo lugar y tené una visión clara de tus finanzas.
               </p>
             </div>
             <div className="grid grid-cols-3 gap-3 bg-white p-4 rounded-2xl border border-emeraldDeep/5">
@@ -61,14 +60,13 @@ export function BentoFeatures({ rates }: BentoFeaturesProps) {
               <div className="w-12 h-12 rounded-2xl bg-limeAuria text-emeraldDeep flex items-center justify-center font-bold text-xl mb-6">
                 ⇄
               </div>
-              <h3 className="font-display font-bold text-2xl mb-3">Conversión cruzada directa</h3>
+              <h3 className="font-display font-bold text-2xl mb-3">Convertí sin vueltas</h3>
               <p className="text-sm sm:text-base text-emerald-100/80 leading-relaxed">
-                Compara conversiones aproximadas entre monedas usando tipos de cambio públicos.
-                Este cálculo no es una cotización de compra o venta.
+                Consultá una tasa clara y calculá al instante cuánto recibís en otra moneda.
               </p>
             </div>
             <div className="mt-6 bg-emeraldCard border border-white/10 rounded-2xl p-4 flex items-center justify-between">
-              <span className="text-xs font-semibold text-emerald-200">USD → EUR · Referencia</span>
+              <span className="text-xs font-semibold text-emerald-200">USD → EUR · Ahora</span>
               <span className="px-3 py-1 rounded-full bg-limeAuria text-emeraldDeep font-bold text-xs">
                 1 USD ={' '}
                 {rates.USD_EUR.toLocaleString('es-AR', {
@@ -87,11 +85,10 @@ export function BentoFeatures({ rates }: BentoFeaturesProps) {
                 ✓
               </div>
               <h3 className="font-display font-bold text-2xl mb-3">
-                Actividad filtrable y comprobantes
+                Tu actividad, siempre a mano
               </h3>
               <p className="text-sm sm:text-base text-emeraldDeep/75 leading-relaxed">
-                Revisa una lista de operaciones precargadas y comprobantes ficticios. No se genera
-                PDF ni se envían correos.
+                Consultá tus movimientos y accedé fácilmente al detalle de cada operación.
               </p>
             </div>
             <div className="mt-6 flex flex-wrap items-center gap-2">
@@ -114,15 +111,14 @@ export function BentoFeatures({ rates }: BentoFeaturesProps) {
           <div className="md:col-span-7 bg-limeAuria rounded-3xl p-8 text-emeraldDeep flex flex-col justify-between">
             <div>
               <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emeraldDeep text-limeAuria text-xs font-bold mb-5">
-                <span>ℹ</span> Alcance del prototipo
+                <span>✦</span> Seguridad y confianza
               </div>
               <h3 className="font-display font-bold text-2xl sm:text-3xl mb-3">
-                Sin backend ni servicios financieros
+                Tu tranquilidad, primero
               </h3>
               <p className="text-sm sm:text-base text-emeraldDeep/85 leading-relaxed max-w-xl">
-                Esta versión es una landing page con interacciones locales. No incluye inicio de
-                sesión, base de datos, procesamiento de pagos, asesoría financiera ni certificaciones
-                de seguridad bancaria.
+                Una experiencia pensada para que gestiones tus monedas con confianza, claridad y control
+                en cada paso.
               </p>
             </div>
             <div className="mt-6 bg-white/85 backdrop-blur rounded-2xl p-4 border border-emeraldDeep/10 flex items-start gap-3">
@@ -130,7 +126,7 @@ export function BentoFeatures({ rates }: BentoFeaturesProps) {
                 !
               </span>
               <p className="text-xs sm:text-sm text-emeraldDeep font-medium">
-                No ingreses contraseñas, información personal ni datos financieros en esta demo.
+                Tu privacidad y el control de tu información son parte de una experiencia más simple.
               </p>
             </div>
           </div>
